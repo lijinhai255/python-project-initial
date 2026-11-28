@@ -1,25 +1,25 @@
-[tool.poetry]
+[project]
 name = "python-project-initial"
 version = "0.0.1"
-description = "python项目脚手架"
-authors = ["WalterZhu <hqzhu0461@163.com>"]
+description = "python项目脚手架（uv 版）"
+authors = [{ name = "lijinhai255" }]
 readme = "README.md"
-packages = [
-    { include = "*", from = "src"},
-    { include = "main.py",  from = ""}
+requires-python = ">=3.11"
+dependencies = [
+    "pytest>=7.2.1",
+    "python-dotenv>=1.0.0",
 ]
 
-[tool.poetry.scripts]
+[project.scripts]
 server = "main:main"
-
-[tool.poetry.dependencies]
-python = "^3.11"
-pytest = "^7.2.1"
-python-dotenv = "^1.0.0"
 
 [tool.pytest.ini_options]
 addopts = "-v -W ignore::DeprecationWarning"
+testpaths = ["test"]
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
