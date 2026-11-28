@@ -1,0 +1,21 @@
+.python-version
+  s_8a1313ae08931e::t_2f88c2e47b8d6c 1
+pyproject.toml
+  s_8a1313ae08931e::t_51dc333416d97c 1,4-5,7-10,13,18,21-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "db0b484f7f4a50dc070cf2ff519dbb755679ec99",
+  "prompts": {},
+  "sessions": {
+    "s_8a1313ae08931e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ee1-441a-7073-99e6-2bf5306d782f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lijinhai255 <47961590+lijinhai255@users.noreply.github.com>"
+    }
+  }
+}
